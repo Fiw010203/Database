@@ -1,0 +1,17 @@
+GET http://localhost:3000/api/users/1
+###
+GET http://localhost:3000/api/roles
+###
+POST http://localhost:3000/api/users
+
+###
+POST http://localhost:3000/api/products
+Content-Type: application/json
+
+{
+    "ID": 121534,
+    "name": "joHn",
+    "Sellingprice": 123.02,
+    "cost": 125,
+    "Note":""
+}
